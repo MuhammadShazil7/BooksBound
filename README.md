@@ -1,6 +1,12 @@
 # BooksBound - Book Store Mobile Application
 
-[A new Flutter project.
+https://img.shields.io/badge/Flutter-3.19.0-blue?logo=flutter
+https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black
+https://img.shields.io/badge/Dart-2.19.0-blue?logo=dart
+https://img.shields.io/badge/State%2520Management-Provider-orange
+https://img.shields.io/badge/License-MIT-green
+https://img.shields.io/badge/Platform-Android%2520%257C%2520iOS-lightgrey
+
 
 ## Getting Started
 
